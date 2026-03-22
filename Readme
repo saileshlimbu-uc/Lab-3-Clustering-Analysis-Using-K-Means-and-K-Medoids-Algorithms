@@ -1,0 +1,21 @@
+# MSCS 634 – Lab 3: Clustering Analysis
+
+## Overview
+This lab applies K-Means and K-Medoids clustering to the Wine dataset and evaluates performance using Silhouette Score and Adjusted Rand Index (ARI).
+
+## Methods
+- Standardized dataset
+- Applied K-Means (k=3)
+- Applied K-Medoids (k=3)
+- Evaluated using Silhouette Score and ARI
+
+## Results
+- K-Means is faster but sensitive to outliers
+- K-Medoids is more robust
+- Performance varies depending on cluster structure
+
+## Conclusion
+Both algorithms are effective, but K-Medoids performs better in noisy datasets.
+
+## Requirements
+pip install numpy pandas matplotlib scikit-learn scikit-learn-extra
